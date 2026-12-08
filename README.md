@@ -25,12 +25,13 @@ i mostly write java and python.
 **github**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kishorekaarthik&show_icons=true&count_private=true&include_all_commits=true&bg_color=00000000&hide_border=true&title_color=d29922&text_color=e6edf3&icon_color=8d96a0&ring_color=d29922">
-  <img src="https://github-readme-stats.vercel.app/api?username=kishorekaarthik&show_icons=true&count_private=true&include_all_commits=true&bg_color=00000000&hide_border=true&title_color=bf8700&text_color=1f2328&icon_color=656d76&ring_color=bf8700" height="165" alt="github stats">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" width="100%" alt="github stats">
 </picture>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kishorekaarthik&layout=compact&langs_count=6&bg_color=00000000&hide_border=true&title_color=d29922&text_color=e6edf3&icon_color=8d96a0&ring_color=d29922">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishorekaarthik&layout=compact&langs_count=6&bg_color=00000000&hide_border=true&title_color=bf8700&text_color=1f2328&icon_color=656d76&ring_color=bf8700" height="165" alt="top languages">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
+  <img src="assets/graph-light.svg" width="100%" alt="contribution graph">
 </picture>
 
 <br>
