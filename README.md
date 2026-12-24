@@ -1,39 +1,16 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Kishore Kaarthik">
-</picture>
+I'm Kishore. I write Java and Python in Chennai, and I'm looking for a software or security job.
 
-<br>
+**If you like backend**<br>
+[scan-queue](https://github.com/kishorekaarthik/scan-queue): job queue that keeps going when its workers get killed
 
-hey, i'm kishore.
+**If you like security**<br>
+[SecureDB](https://github.com/kishorekaarthik/SecureDB): vault that swaps PAN and Aadhaar numbers for tokens
 
-i build backend systems with security in mind. lately that means queues that don't lose jobs, vaults that keep PII out of reach, and RAG tools i actually measure instead of eyeballing.
+**If you like AI**<br>
+[ATT&CK Copilot](https://github.com/kishorekaarthik/attack-rag-eval): looks up MITRE techniques from a description. [Try it](https://attack-copilot.streamlit.app/).<br>
+[CyberShield](https://github.com/kishorekaarthik/Cybershield): flags abusive posts while you type
 
-i mostly write java and python.
+**If you like open source**<br>
+Pull requests merged in [microsoft/apm](https://github.com/microsoft/apm/pull/7797), [HarnessRouter](https://github.com/HarnessRouter/harnessrouter/pull/929), [Aletheore](https://github.com/Aletheore/Aletheore/pull/2092) and [Argus](https://github.com/gy15901580825/Argus/pull/490)
 
-<br>
-
-**selected work**
-
-[scan-queue](https://github.com/kishorekaarthik/scan-queue) &nbsp;·&nbsp; java job queue that scans uploads with YARA. 100k jobs through kill 9 chaos testing, none lost<br>
-[securedb](https://github.com/kishorekaarthik/SecureDB) &nbsp;·&nbsp; PII tokenization service for India's DPDP Act, with row level security and 410+ tests<br>
-[attack-rag-eval](https://github.com/kishorekaarthik/attack-rag-eval) &nbsp;·&nbsp; RAG over MITRE ATT&CK with a real eval harness, [live here](https://attack-copilot.streamlit.app/)<br>
-[cybershield](https://github.com/kishorekaarthik/Cybershield) &nbsp;·&nbsp; text and image cyberbullying detection, paper presented at ICACTEA 2026
-
-<br>
-
-**github**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" width="100%" alt="github stats">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
-  <img src="assets/graph-light.svg" width="100%" alt="contribution graph">
-</picture>
-
-<br>
-
-<sub>[portfolio](https://kishorekaarthik.is-a.dev/) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/kishore-kaarthik-487853257) &nbsp;·&nbsp; [email](mailto:skishorekaarthik@gmail.com)</sub>
+[Portfolio](https://kishorekaarthik.is-a.dev/) | [LinkedIn](https://www.linkedin.com/in/kishore-kaarthik-487853257) | [Email](mailto:skishorekaarthik@gmail.com)
